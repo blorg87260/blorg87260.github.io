@@ -36,7 +36,7 @@ function activate(id, { updateHash = true } = {}) {
   aboutEl.textContent = mode.about ?? '';
   input.accept = mode.accept.join(',');
   input.multiple = mode.multiple !== false;
-  document.title = `${mode.title ?? mode.label} · Lab Data Tools`;
+  document.title = `${mode.title ?? mode.label} · data processor`;
   if (updateHash && location.hash.slice(1) !== mode.id) history.replaceState(null, '', '#' + mode.id);
 }
 
